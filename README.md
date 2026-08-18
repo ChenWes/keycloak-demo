@@ -1,3 +1,5 @@
+
+
 # React关联至Keycloak
 
 ## 博客《keycloak学习》
@@ -36,4 +38,4 @@ git clone https://github.com/ChenWes/keycloak-demo
 * clientId: 刚刚创建的client名称（例如'democlient'）
 
 ## 第六步：运行react应用测试
-在本示例中，在命令行运行yarn start或npm start，会自动打开http://localhost:3000
+在本示例中，先在命令行运行yarn install或npm install安装依赖，然后运行yarn start或npm start，会自动打开http://localhost:3000
